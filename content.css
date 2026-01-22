@@ -1,0 +1,41 @@
+.xspb-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0 10px;
+  padding: 6px 8px;
+  border: 1px solid rgba(15, 20, 25, 0.2);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  color: #0f1419;
+}
+
+.xspb-button {
+  appearance: none;
+  border: none;
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: #0f1419;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.xspb-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.xspb-status {
+  font-weight: 500;
+}
+
+.xspb-status[data-type="error"] {
+  color: #d93025;
+}
+
+.xspb-status[data-type="success"] {
+  color: #1a7f37;
+}

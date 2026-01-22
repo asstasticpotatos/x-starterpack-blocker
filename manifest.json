@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "X Starterpack Blocker",
+  "version": "0.1.0",
+  "description": "Block all profiles shown in an X starterpack with one click.",
+  "action": {
+    "default_title": "Starterpack Blocker"
+  },
+  "permissions": ["storage", "webRequest"],
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html"
+}
